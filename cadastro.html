@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro</title>
+</head>
+<body>
+    <h2>Cadastro</h2>
+    <h3>Preencha os dados abaixo para realizar o cadastro</h3>
+</body>
+<form action="#" method="POST">
+    <fieldset>
+        <legend>Nome e sobrenome</legend>
+        <label for="nome">Nome:</label>
+        <input type="text" placeholder="insira seu nome" name="nome" required/>
+
+        <label for="sobrenome">Sobrenome:</label>
+        <input type="text" placeholder="insira seu sobrenome" name="sobrenome" required/>
+    </fieldset>
+
+<p></p>
+<fieldset>
+    <legend>Dados pessoais</legend>
+    <label for="email">E-mail:</label>
+    <input type="email" placeholder="usuario@gmail.com" name="email" required/>
+
+    <div></div>
+    <p></p>
+    <label for="senha">Senha:</label>
+    <input type="password" placeholder="********" name="password" required/>
+
+    <div>
+    <p></p>
+    <label for="data de nascimento">Data de nascimento: </label>
+    <input type="date" name="date"/ required>
+    </div>
+
+    <div>
+    <p></p>
+    <label for="Genero">Gênero: </label>
+    </div>
+
+    <div>
+    <input type="radio" id="cisgenero" name="genero" value="Cisgênero"/>
+    <label for="cisgenero">Cisgênero</label>
+    </div>
+
+    <div>
+    <input type="radio" id="trangenero" name="genero" value="Transgênero"/>
+    <label for="transgenero">Transgênero</label>
+    </div>
+
+    <div>
+    <input type="radio" id="naobrinario" name="genero" value="Não binário"/>
+    <label for="naobinario">Não binário</label>
+    </div>
+
+
+    <input type="radio" id="outros" name="genero" value="Outros"/>
+    <label for="outros">Outros</label>
+
+</fieldset>
+
+<p></p>
+
+<fieldset>
+    <legend>Áreas do TI que mais te interessam</legend>
+    <input type="checkbox" id="area1" name="area" value="DesenvolvimentoDeSoftware">
+    <label for="area1">Desenvolvimento de Software</label>
+    <div></div>
+    <input type="checkbox" id="area2" name="area" value="SegurançaDaInformação">
+    <label for="area2">Segurança da Informação</label>
+     
+    <div></div>
+    <input type="checkbox" id="area3" name="area" value="AnaliseCienciaDados">
+    <label for="area3">Análise e Ciência de Dados</label>
+
+    <div></div>
+    <input type="checkbox" id="area4" name="area" value="admBancodeDados">
+    <label for="area4">Administração de Banco de Dados</label>
+
+    <div></div>
+    <input type="checkbox" id="area5" name="area" value="CloudComputing">
+    <label for="area5">Cloud Computing</label>
+
+    <div></div>
+    <input type="checkbox" id="area6" name="area" value="Suporte">
+    <label for="area6">Suporte Técnico</label>
+
+    <div></div>
+    <input type="checkbox" id="area7" name="area" value="GerenciamentoProjetos">
+    <label for="area7">Gerenciamento de Projetos de TI
+</fieldset>
+
+<img src="C:\Users\isisz\OneDrive\Documentos\isis/TI.jpg"  width="300" height="200">
+<p></p>
+<a href="https://www.diariodeti.com.br/comecar-na-carreira-de-ti/">Carreiras na área de TI</a>
+<p></p>
+<button type="reset">Limpar</button>
+<button type="submit">Enviar</button>
+</form>
+
+
+</html>
